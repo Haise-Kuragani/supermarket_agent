@@ -12,7 +12,7 @@ answer, it replies: "I don't know. Please ask at the customer counter."
 ## Run
 ```
 ollama pull nomic-embed-text
-ollama pull qwen3.5:4b
+ollama pull gemma4:26b
 python agent.py
 ```
 
